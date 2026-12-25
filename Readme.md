@@ -101,7 +101,7 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 ## 📧 Contact
 
-Your Name - @arjun1132_sudo - sudoarjun5@gmail.com
+Your Name - @arjun1132_sudo - anmolshiv1974@gmail.com
 
 Project Link: https://github.com/Anmol-sudo/recipe-app
 
